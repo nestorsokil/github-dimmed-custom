@@ -283,7 +283,12 @@
     "keyword.documentation": { "foreground": "#57ab5a", "fontStyle": "bold italic" },
     "keyword.documentation:java": { "foreground": "#57ab5a", "fontStyle": "bold italic" },
     "modifier": "#f47067",
-    "variable.language": { "foreground": "#f47067", "fontStyle": "" }
+    "variable.language": { "foreground": "#f47067", "fontStyle": "" },
+    "label:go": "#adbac7",
+    "function.defaultLibrary:go": "#adbac7",
+    "type.defaultLibrary:go": "#adbac7",
+    "variable.readonly:go": { "foreground": "#adbac7", "fontStyle": "bold italic" },
+    "variable.readonly.defaultLibrary:go": { "foreground": "#f47067", "fontStyle": "" }
   },
   "tokenColors": [
     {
@@ -463,6 +468,111 @@
       "scope": "storage.type.var.java",
       "settings": {
         "foreground": "#f47067"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.go",
+        "entity.name.function.support.go",
+        "entity.name.function.support.builtin.go"
+      ],
+      "settings": {
+        "foreground": "#adbac7"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.go",
+        "entity.name.type.any.go",
+        "entity.name.type.comparable.go",
+        "entity.name.type.package.go",
+        "entity.name.import.go",
+        "variable.other.import.go",
+        "storage.type.boolean.go",
+        "storage.type.byte.go",
+        "storage.type.error.go",
+        "storage.type.numeric.go",
+        "storage.type.rune.go",
+        "storage.type.string.go",
+        "storage.type.uintptr.go"
+      ],
+      "settings": {
+        "foreground": "#adbac7"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.go",
+        "variable.other.assignment.go",
+        "variable.other.label.go",
+        "variable.parameter.go"
+      ],
+      "settings": {
+        "foreground": "#adbac7"
+      }
+    },
+    {
+      "scope": "variable.other.property.go",
+      "settings": {
+        "foreground": "#adbac7",
+        "fontStyle": "bold italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator.address.go",
+        "keyword.operator.arithmetic.go",
+        "keyword.operator.arithmetic.bitwise.go",
+        "keyword.operator.assignment.go",
+        "keyword.operator.channel.go",
+        "keyword.operator.comparison.go",
+        "keyword.operator.decrement.go",
+        "keyword.operator.increment.go",
+        "keyword.operator.ellipsis.go",
+        "keyword.operator.logical.go"
+      ],
+      "settings": {
+        "foreground": "#adbac7"
+      }
+    },
+    {
+      "scope": [
+        "keyword.other.unit.binary.go",
+        "keyword.other.unit.hexadecimal.go",
+        "keyword.other.unit.octal.go",
+        "keyword.other.unit.imaginary.go",
+        "keyword.other.unit.exponent.decimal.go",
+        "keyword.other.unit.exponent.hexadecimal.go",
+        "keyword.operator.minus.exponent.decimal.go",
+        "keyword.operator.plus.exponent.decimal.go",
+        "keyword.operator.minus.exponent.hexadecimal.go",
+        "keyword.operator.plus.exponent.hexadecimal.go",
+        "punctuation.separator.constant.numeric.go",
+        "constant.other.rune.go",
+        "string.quoted.rune.go",
+        "string.quoted.raw.go"
+      ],
+      "settings": {
+        "foreground": "#96d0ff"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.begin.bracket.curly.go",
+        "punctuation.definition.end.bracket.curly.go",
+        "punctuation.definition.begin.bracket.round.go",
+        "punctuation.definition.end.bracket.round.go",
+        "punctuation.definition.begin.bracket.square.go",
+        "punctuation.definition.end.bracket.square.go",
+        "punctuation.definition.imports.begin.bracket.round.go",
+        "punctuation.definition.imports.end.bracket.round.go",
+        "punctuation.other.colon.go",
+        "punctuation.other.comma.go",
+        "punctuation.other.period.go",
+        "punctuation.terminator.go"
+      ],
+      "settings": {
+        "foreground": "#adbac7"
       }
     },
     {
