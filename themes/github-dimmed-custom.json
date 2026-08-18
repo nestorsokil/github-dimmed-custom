@@ -536,6 +536,12 @@
       }
     },
     {
+      "scope": "constant.language.boolean.go",
+      "settings": {
+        "foreground": "#f47067"
+      }
+    },
+    {
       "scope": [
         "keyword.other.unit.binary.go",
         "keyword.other.unit.hexadecimal.go",
