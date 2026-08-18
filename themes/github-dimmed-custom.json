@@ -10,7 +10,7 @@
     "textBlockQuote.background": "#14181e",
     "textBlockQuote.border": "#444c56",
     "textCodeBlock.background": "#636e7b66",
-    "textPreformat.foreground": "#768390",
+    "textPreformat.foreground": "#f69d50",
     "textPreformat.background": "#636e7b66",
     "textSeparator.foreground": "#2d333b",
     "icon.foreground": "#768390",
@@ -763,7 +763,7 @@
     {
       "scope": "markup.inline.raw",
       "settings": {
-        "foreground": "#adbac7"
+        "foreground": "#f69d50"
       }
     },
     {
