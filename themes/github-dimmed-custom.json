@@ -285,8 +285,15 @@
     "modifier": "#f47067",
     "variable.language": { "foreground": "#f47067", "fontStyle": "" },
     "label:go": "#adbac7",
-    "function.defaultLibrary:go": "#adbac7",
-    "type.defaultLibrary:go": "#adbac7",
+    "property:go": { "foreground": "#adbac7", "fontStyle": "italic" },
+    "operator:go": "#f47067",
+    "namespace:go": "#636e7b",
+    "function:go": "#cdd9e5",
+    "function.declaration:go": { "foreground": "#cdd9e5", "fontStyle": "bold" },
+    "method:go": "#cdd9e5",
+    "method.declaration:go": { "foreground": "#cdd9e5", "fontStyle": "bold" },
+    "function.defaultLibrary:go": "#cdd9e5",
+    "type.defaultLibrary:go": "#f47067",
     "variable.readonly:go": { "foreground": "#adbac7", "fontStyle": "bold italic" },
     "variable.readonly.defaultLibrary:go": { "foreground": "#f47067", "fontStyle": "" }
   },
@@ -299,6 +306,12 @@
       ],
       "settings": {
         "foreground": "#768390"
+      }
+    },
+    {
+      "scope": "keyword.codetag.notation",
+      "settings": {
+        "foreground": "#c69026"
       }
     },
     {
@@ -334,13 +347,21 @@
     },
     {
       "scope": [
-        "constant.other.placeholder",
         "constant.character",
         "constant.numeric",
         "constant.language.boolean"
       ],
       "settings": {
         "foreground": "#96d0ff"
+      }
+    },
+    {
+      "scope": [
+        "constant.other.placeholder",
+        "constant.character.escape"
+      ],
+      "settings": {
+        "foreground": "#cdd9e5"
       }
     },
     {
@@ -471,13 +492,25 @@
       }
     },
     {
+      "scope": "entity.name.type.package.go",
+      "settings": {
+        "foreground": "#636e7b"
+      }
+    },
+    {
+      "scope": "entity.name.function.go",
+      "settings": {
+        "foreground": "#cdd9e5",
+        "fontStyle": "bold"
+      }
+    },
+    {
       "scope": [
-        "entity.name.function.go",
         "entity.name.function.support.go",
         "entity.name.function.support.builtin.go"
       ],
       "settings": {
-        "foreground": "#adbac7"
+        "foreground": "#cdd9e5"
       }
     },
     {
@@ -485,9 +518,15 @@
         "entity.name.type.go",
         "entity.name.type.any.go",
         "entity.name.type.comparable.go",
-        "entity.name.type.package.go",
         "entity.name.import.go",
-        "variable.other.import.go",
+        "variable.other.import.go"
+      ],
+      "settings": {
+        "foreground": "#adbac7"
+      }
+    },
+    {
+      "scope": [
         "storage.type.boolean.go",
         "storage.type.byte.go",
         "storage.type.error.go",
@@ -497,7 +536,7 @@
         "storage.type.uintptr.go"
       ],
       "settings": {
-        "foreground": "#adbac7"
+        "foreground": "#f47067"
       }
     },
     {
@@ -515,7 +554,7 @@
       "scope": "variable.other.property.go",
       "settings": {
         "foreground": "#adbac7",
-        "fontStyle": "bold italic"
+        "fontStyle": "italic"
       }
     },
     {
@@ -532,7 +571,7 @@
         "keyword.operator.logical.go"
       ],
       "settings": {
-        "foreground": "#adbac7"
+        "foreground": "#f47067"
       }
     },
     {

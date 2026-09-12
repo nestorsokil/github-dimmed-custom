@@ -14,6 +14,29 @@
         "uiTheme": "vs-dark",
         "path": "./themes/github-dimmed-custom.json"
       }
+    ],
+    "grammars": [
+      {
+        "scopeName": "codetag.injection",
+        "path": "./syntaxes/codetags.json",
+        "injectTo": [
+          "source.go",
+          "source.java",
+          "source.js",
+          "source.jsx",
+          "source.ts",
+          "source.tsx",
+          "source.python",
+          "source.rust",
+          "source.c",
+          "source.cpp",
+          "source.shell",
+          "source.yaml",
+          "source.sql",
+          "source.hcl",
+          "source.dockerfile"
+        ]
+      }
     ]
   }
 }
